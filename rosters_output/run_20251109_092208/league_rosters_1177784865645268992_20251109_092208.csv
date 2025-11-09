@@ -1,0 +1,163 @@
+roster_id,owner_id,username,team_name,player_id,full_name,first_name,last_name,position,team,number,status,injury_status,is_starter,wins,losses,ties,fpts,keeper_eligible,draft_cost,keeper_cost_year1,keeper_cost_year2,keeper_cost_year3
+1,1177784354780348416,EMcKown173,Waukee Whalers,11564,Drake Maye,Drake,Maye,QB,NE,10.0,Active,,Yes,2,7,0,1024,Yes,3,4,5,6
+1,1177784354780348416,EMcKown173,Waukee Whalers,11631,Brian Thomas,Brian,Thomas,WR,JAX,7.0,Active,Questionable,No,2,7,0,1024,Yes,28,36,44,52
+1,1177784354780348416,EMcKown173,Waukee Whalers,11647,Kimani Vidal,Kimani,Vidal,RB,LAC,30.0,Active,,Yes,2,7,0,1024,No,0,1,2,3
+1,1177784354780348416,EMcKown173,Waukee Whalers,12495,Ollie Gordon,Ollie,Gordon,RB,MIA,31.0,Active,Questionable,No,2,7,0,1024,No,0,1,2,3
+1,1177784354780348416,EMcKown173,Waukee Whalers,12497,Tory Horton,Tory,Horton,WR,SEA,15.0,Active,,No,2,7,0,1024,Yes,2,3,4,5
+1,1177784354780348416,EMcKown173,Waukee Whalers,12503,Isaiah Bond,Isaiah,Bond,WR,CLE,16.0,Active,,No,2,7,0,1024,Yes,1,2,3,4
+1,1177784354780348416,EMcKown173,Waukee Whalers,12517,Colston Loveland,Colston,Loveland,TE,CHI,84.0,Active,,Yes,2,7,0,1024,Yes,3,4,5,6
+1,1177784354780348416,EMcKown173,Waukee Whalers,12518,Tyler Warren,Tyler,Warren,TE,IND,84.0,Active,,Yes,2,7,0,1024,Yes,5,6,9,12
+1,1177784354780348416,EMcKown173,Waukee Whalers,12519,Luther Burden,Luther,Burden,WR,CHI,10.0,Active,Out,No,2,7,0,1024,Yes,3,4,5,6
+1,1177784354780348416,EMcKown173,Waukee Whalers,12522,Cam Ward,Cam,Ward,QB,TEN,1.0,Active,,No,2,7,0,1024,Yes,3,4,5,6
+1,1177784354780348416,EMcKown173,Waukee Whalers,12526,Tetairoa McMillan,Tetairoa,McMillan,WR,CAR,4.0,Active,,Yes,2,7,0,1024,Yes,13,16,21,26
+1,1177784354780348416,EMcKown173,Waukee Whalers,12529,TreVeyon Henderson,TreVeyon,Henderson,RB,NE,32.0,Active,,Yes,2,7,0,1024,Yes,19,24,29,37
+1,1177784354780348416,EMcKown173,Waukee Whalers,2216,Mike Evans,Mike,Evans,WR,TB,13.0,Inactive,IR,No,2,7,0,1024,Yes,8,11,14,17
+1,1177784354780348416,EMcKown173,Waukee Whalers,4983,DJ Moore,DJ,Moore,WR,CHI,2.0,Active,,Yes,2,7,0,1024,Yes,10,13,16,21
+1,1177784354780348416,EMcKown173,Waukee Whalers,5927,Terry McLaurin,Terry,McLaurin,WR,WAS,17.0,Active,Out,No,2,7,0,1024,Yes,14,17,22,27
+1,1177784354780348416,EMcKown173,Waukee Whalers,8259,Cameron Dicker,Cameron,Dicker,K,LAC,11.0,Active,,Yes,2,7,0,1024,No,1,2,3,4
+1,1177784354780348416,EMcKown173,Waukee Whalers,8408,Jordan Mason,Jordan,Mason,RB,MIN,27.0,Active,,No,2,7,0,1024,Yes,1,2,3,4
+1,1177784354780348416,EMcKown173,Waukee Whalers,9224,Chase Brown,Chase,Brown,RB,CIN,30.0,Active,,No,2,7,0,1024,Yes,25,33,41,49
+1,1177784354780348416,EMcKown173,Waukee Whalers,9756,Jordan Addison,Jordan,Addison,WR,MIN,3.0,Active,,Yes,2,7,0,1024,Yes,3,4,5,6
+1,1177784354780348416,EMcKown173,Waukee Whalers,CLE,,Cleveland,Browns,DEF,CLE,,,,Yes,2,7,0,1024,No,0,1,2,3
+2,1257092907945443328,superdoughy,,12469,Dylan Sampson,Dylan,Sampson,RB,CLE,22.0,Active,,No,4,5,0,1128,Yes,1,2,3,4
+2,1257092907945443328,superdoughy,,12530,Travis Hunter,Travis,Hunter,WR,JAX,12.0,Inactive,IR,No,4,5,0,1128,Yes,9,12,15,18
+2,1257092907945443328,superdoughy,,1433,Brandon McManus,Brandon,McManus,K,GB,17.0,Active,,Yes,4,5,0,1128,No,0,1,2,3
+2,1257092907945443328,superdoughy,,4034,Christian McCaffrey,Christian,McCaffrey,RB,SF,23.0,Active,,Yes,4,5,0,1128,Yes,31,39,47,57
+2,1257092907945443328,superdoughy,,4981,Calvin Ridley,Calvin,Ridley,WR,TEN,0.0,Active,Out,No,4,5,0,1128,Yes,4,5,6,9
+2,1257092907945443328,superdoughy,,4988,Nick Chubb,Nick,Chubb,RB,HOU,21.0,Active,,No,4,5,0,1128,Yes,1,2,3,4
+2,1257092907945443328,superdoughy,,5846,DK Metcalf,DK,Metcalf,WR,PIT,4.0,Active,,No,4,5,0,1128,Yes,11,14,17,22
+2,1257092907945443328,superdoughy,,5870,Daniel Jones,Daniel,Jones,QB,IND,17.0,Active,,Yes,4,5,0,1128,No,0,1,2,3
+2,1257092907945443328,superdoughy,,5872,Deebo Samuel,Deebo,Samuel,WR,WAS,1.0,Active,,Yes,4,5,0,1128,Yes,7,10,13,16
+2,1257092907945443328,superdoughy,,6770,Joe Burrow,Joe,Burrow,QB,CIN,9.0,Inactive,IR,No,4,5,0,1128,Yes,16,21,26,34
+2,1257092907945443328,superdoughy,,7021,Rico Dowdle,Rico,Dowdle,RB,CAR,5.0,Active,,Yes,4,5,0,1128,No,0,1,2,3
+2,1257092907945443328,superdoughy,,7547,Amon-Ra St. Brown,Amon-Ra,St. Brown,WR,DET,14.0,Active,,Yes,4,5,0,1128,Yes,45,55,65,75
+2,1257092907945443328,superdoughy,,7571,Rashod Bateman,Rashod,Bateman,WR,BAL,7.0,Active,,No,4,5,0,1128,Yes,3,4,5,6
+2,1257092907945443328,superdoughy,,8111,Cade Otton,Cade,Otton,TE,TB,88.0,Active,,No,4,5,0,1128,No,0,1,2,3
+2,1257092907945443328,superdoughy,,8112,Drake London,Drake,London,WR,ATL,5.0,Active,,Yes,4,5,0,1128,Yes,30,38,46,56
+2,1257092907945443328,superdoughy,,8130,Trey McBride,Trey,McBride,TE,ARI,85.0,Active,,Yes,4,5,0,1128,Yes,25,33,41,49
+2,1257092907945443328,superdoughy,,8134,Khalil Shakir,Khalil,Shakir,WR,BUF,10.0,Active,,No,4,5,0,1128,Yes,1,2,3,4
+2,1257092907945443328,superdoughy,,8151,Kenneth Walker,Kenneth,Walker,RB,SEA,9.0,Active,,Yes,4,5,0,1128,Yes,21,26,34,42
+2,1257092907945443328,superdoughy,,9753,Zach Charbonnet,Zach,Charbonnet,RB,SEA,26.0,Active,,No,4,5,0,1128,Yes,3,4,5,6
+2,1257092907945443328,superdoughy,,JAX,,Jacksonville,Jaguars,DEF,JAX,,,,Yes,4,5,0,1128,No,0,1,2,3
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,11632,Malik Nabers,Malik,Nabers,WR,NYG,1.0,Inactive,IR,No,6,3,0,1066,Yes,42,50,60,70
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,11637,Keon Coleman,Keon,Coleman,WR,BUF,0.0,Active,,Yes,6,3,0,1066,Yes,5,6,9,12
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,12509,Tre' Harris,Tre',Harris,WR,LAC,9.0,Active,,No,6,3,0,1066,Yes,3,4,5,6
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,12510,Jalen Milroe,Jalen,Milroe,QB,SEA,6.0,Active,Out,No,6,3,0,1066,Yes,2,3,4,5
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3198,Derrick Henry,Derrick,Henry,RB,BAL,22.0,Active,,Yes,6,3,0,1066,Yes,35,43,51,61
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3678,Wil Lutz,Wil,Lutz,K,DEN,3.0,Active,,Yes,6,3,0,1066,No,0,1,2,3
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,4035,Alvin Kamara,Alvin,Kamara,RB,NO,41.0,Active,,No,6,3,0,1066,Yes,15,18,23,28
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,4046,Patrick Mahomes,Patrick,Mahomes,QB,KC,15.0,Active,,No,6,3,0,1066,Yes,7,10,13,16
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,4381,Taysom Hill,Taysom,Hill,TE,NO,7.0,Active,,Yes,6,3,0,1066,No,0,1,2,3
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,4881,Lamar Jackson,Lamar,Jackson,QB,BAL,8.0,Active,,Yes,6,3,0,1066,Yes,23,28,36,44
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,6790,D'Andre Swift,D'Andre,Swift,RB,CHI,4.0,Active,Out,No,6,3,0,1066,Yes,5,6,9,12
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,7543,Travis Etienne,Travis,Etienne,RB,JAX,1.0,Active,,No,6,3,0,1066,Yes,3,4,5,6
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,8137,George Pickens,George,Pickens,WR,DAL,3.0,Active,,No,6,3,0,1066,Yes,5,6,9,12
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,8144,Chris Olave,Chris,Olave,WR,NO,12.0,Active,,Yes,6,3,0,1066,Yes,6,9,12,15
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,8228,Jaylen Warren,Jaylen,Warren,RB,PIT,30.0,Active,,Yes,6,3,0,1066,Yes,2,3,4,5
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,9221,Jahmyr Gibbs,Jahmyr,Gibbs,RB,DET,0.0,Active,,Yes,6,3,0,1066,Yes,46,56,66,76
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,9481,Luke Musgrave,Luke,Musgrave,TE,GB,88.0,Active,,No,6,3,0,1066,No,0,1,2,3
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,9487,Parker Washington,Parker,Washington,WR,JAX,11.0,Active,,Yes,6,3,0,1066,No,0,1,2,3
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,DET,,Detroit,Lions,DEF,DET,,,,Yes,6,3,0,1066,Yes,1,2,3,4
+3,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,TB,,Tampa Bay,Buccaneers,DEF,TB,,,,No,6,3,0,1066,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,10229,Rashee Rice,Rashee,Rice,WR,KC,4.0,Active,,No,3,6,0,1075,Yes,7,10,13,16
+4,868948404477284352,skolporter,DirtyOldPissJugs,11566,Jayden Daniels,Jayden,Daniels,QB,WAS,5.0,Active,Out,No,3,6,0,1075,Yes,26,34,42,50
+4,868948404477284352,skolporter,DirtyOldPissJugs,11638,Ricky Pearsall,Ricky,Pearsall,WR,SF,1.0,Active,Out,No,3,6,0,1075,Yes,5,6,9,12
+4,868948404477284352,skolporter,DirtyOldPissJugs,11792,Will Reichard,Will,Reichard,K,MIN,16.0,Active,,Yes,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,12481,Cam Skattebo,Cam,Skattebo,RB,NYG,44.0,Inactive,IR,No,3,6,0,1075,Yes,7,10,13,16
+4,868948404477284352,skolporter,DirtyOldPissJugs,12485,Tez Johnson,Tez,Johnson,WR,TB,15.0,Active,,Yes,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,12496,Tai Felton,Tai,Felton,WR,MIN,13.0,Active,,No,3,6,0,1075,Yes,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,12507,Omarion Hampton,Omarion,Hampton,RB,LAC,8.0,Inactive,IR,No,3,6,0,1075,Yes,25,33,41,49
+4,868948404477284352,skolporter,DirtyOldPissJugs,12514,Emeka Egbuka,Emeka,Egbuka,WR,TB,2.0,Active,,Yes,3,6,0,1075,Yes,8,11,14,17
+4,868948404477284352,skolporter,DirtyOldPissJugs,12520,Xavier Restrepo,Xavier,Restrepo,WR,TEN,87.0,Active,,No,3,6,0,1075,Yes,1,2,3,4
+4,868948404477284352,skolporter,DirtyOldPissJugs,1339,Zach Ertz,Zach,Ertz,TE,WAS,86.0,Active,,Yes,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,19,Joe Flacco,Joe,Flacco,QB,CIN,16.0,Active,,No,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,4098,Kareem Hunt,Kareem,Hunt,RB,KC,29.0,Active,,No,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,4199,Aaron Jones,Aaron,Jones,RB,MIN,33.0,Active,Questionable,Yes,3,6,0,1075,No,5,6,9,12
+4,868948404477284352,skolporter,DirtyOldPissJugs,4866,Saquon Barkley,Saquon,Barkley,RB,PHI,26.0,Active,Questionable,Yes,3,6,0,1075,Yes,44,52,62,72
+4,868948404477284352,skolporter,DirtyOldPissJugs,4943,Sam Darnold,Sam,Darnold,QB,SEA,14.0,Active,,Yes,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,5844,T.J. Hockenson,T.J.,Hockenson,TE,MIN,87.0,Active,,No,3,6,0,1075,Yes,9,12,15,18
+4,868948404477284352,skolporter,DirtyOldPissJugs,6794,Justin Jefferson,Justin,Jefferson,WR,MIN,18.0,Active,,Yes,3,6,0,1075,Yes,46,56,66,76
+4,868948404477284352,skolporter,DirtyOldPissJugs,6801,Tee Higgins,Tee,Higgins,WR,CIN,5.0,Active,,No,3,6,0,1075,Yes,13,16,21,26
+4,868948404477284352,skolporter,DirtyOldPissJugs,8121,Romeo Doubs,Romeo,Doubs,WR,GB,87.0,Active,,Yes,3,6,0,1075,No,0,1,2,3
+4,868948404477284352,skolporter,DirtyOldPissJugs,SEA,,Seattle,Seahawks,DEF,SEA,,,,Yes,3,6,0,1075,No,0,1,2,3
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,11565,J.J. McCarthy,J.J.,McCarthy,QB,MIN,9.0,Active,,No,6,3,0,1063,Yes,2,3,4,5
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,11604,Brock Bowers,Brock,Bowers,TE,LV,89.0,Active,,Yes,6,3,0,1063,Yes,27,35,43,51
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,12533,Jacory Croskey-Merritt,Jacory,Croskey-Merritt,RB,WAS,22.0,Active,,No,6,3,0,1063,Yes,4,5,6,9
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,12535,Isaac TeSlaa,Isaac,TeSlaa,WR,DET,18.0,Active,,No,6,3,0,1063,Yes,3,4,5,6
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,12536,Jaylin Noel,Jaylin,Noel,WR,HOU,14.0,Active,,No,6,3,0,1063,Yes,1,2,3,4
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,12641,Jaylin Lane,Jaylin,Lane,WR,WAS,83.0,Active,,No,6,3,0,1063,Yes,0,1,2,3
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,12711,Tyler Loop,Tyler,Loop,K,BAL,33.0,Active,,Yes,6,3,0,1063,Yes,1,2,3,4
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,1479,Keenan Allen,Keenan,Allen,WR,LAC,13.0,Active,,Yes,6,3,0,1063,No,0,1,2,3
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,3163,Jared Goff,Jared,Goff,QB,DET,16.0,Active,,No,6,3,0,1063,Yes,1,2,3,4
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,4984,Josh Allen,Josh,Allen,QB,BUF,17.0,Active,,Yes,6,3,0,1063,Yes,23,28,36,44
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,5012,Mark Andrews,Mark,Andrews,TE,BAL,89.0,Active,,No,6,3,0,1063,Yes,4,5,6,9
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,6786,CeeDee Lamb,CeeDee,Lamb,WR,DAL,88.0,Active,,No,6,3,0,1063,Yes,39,47,57,67
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,6806,J.K. Dobbins,J.K.,Dobbins,RB,DEN,27.0,Active,,Yes,6,3,0,1063,Yes,1,2,3,4
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,7525,DeVonta Smith,DeVonta,Smith,WR,PHI,6.0,Active,,No,6,3,0,1063,Yes,10,13,16,21
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,8126,Wan'Dale Robinson,Wan'Dale,Robinson,WR,NYG,17.0,Active,,No,6,3,0,1063,No,1,2,3,4
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,8148,Jameson Williams,Jameson,Williams,WR,DET,1.0,Active,,Yes,6,3,0,1063,Yes,11,14,17,22
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,8155,Breece Hall,Breece,Hall,RB,NYJ,20.0,Active,,Yes,6,3,0,1063,Yes,25,33,41,49
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,9488,Jaxon Smith-Njigba,Jaxon,Smith-Njigba,WR,SEA,11.0,Active,,Yes,6,3,0,1063,Yes,18,23,28,36
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,9509,Bijan Robinson,Bijan,Robinson,RB,ATL,7.0,Active,,Yes,6,3,0,1063,Yes,43,51,61,71
+5,1002062621018947584,c4rt3r,Lets Get Tropical ,BUF,,Buffalo,Bills,DEF,BUF,,,,Yes,6,3,0,1063,No,0,1,2,3
+6,1258161481724207104,CousinJoeseph,,11533,Brandon Aubrey,Brandon,Aubrey,K,DAL,17.0,Active,,No,2,7,0,1034,Yes,1,2,3,4
+6,1258161481724207104,CousinJoeseph,,11563,Bo Nix,Bo,Nix,QB,DEN,10.0,Active,,No,2,7,0,1034,Yes,6,9,12,15
+6,1258161481724207104,CousinJoeseph,,11624,Xavier Worthy,Xavier,Worthy,WR,KC,1.0,Active,,No,2,7,0,1034,Yes,9,12,15,18
+6,1258161481724207104,CousinJoeseph,,12489,RJ Harvey,RJ,Harvey,RB,DEN,12.0,Active,,No,2,7,0,1034,Yes,6,9,12,15
+6,1258161481724207104,CousinJoeseph,,12492,Pat Bryant,Pat,Bryant,WR,DEN,13.0,Active,,No,2,7,0,1034,Yes,2,3,4,5
+6,1258161481724207104,CousinJoeseph,,12508,Jaxson Dart,Jaxson,Dart,QB,NYG,6.0,Active,,No,2,7,0,1034,Yes,3,4,5,6
+6,1258161481724207104,CousinJoeseph,,12512,Quinshon Judkins,Quinshon,Judkins,RB,CLE,10.0,Active,Out,Yes,2,7,0,1034,Yes,9,12,15,18
+6,1258161481724207104,CousinJoeseph,,12521,Elijah Arroyo,Elijah,Arroyo,TE,SEA,18.0,Active,,No,2,7,0,1034,Yes,2,3,4,5
+6,1258161481724207104,CousinJoeseph,,12527,Ashton Jeanty,Ashton,Jeanty,RB,LV,2.0,Active,,Yes,2,7,0,1034,Yes,37,45,55,65
+6,1258161481724207104,CousinJoeseph,,1466,Travis Kelce,Travis,Kelce,TE,KC,87.0,Active,,No,2,7,0,1034,Yes,3,4,5,6
+6,1258161481724207104,CousinJoeseph,,2020,Cairo Santos,Cairo,Santos,K,CHI,8.0,Active,,Yes,2,7,0,1034,No,0,1,2,3
+6,1258161481724207104,CousinJoeseph,,2133,Davante Adams,Davante,Adams,WR,LAR,17.0,Active,,Yes,2,7,0,1034,Yes,7,10,13,16
+6,1258161481724207104,CousinJoeseph,,4018,Joe Mixon,Joe,Mixon,RB,HOU,28.0,Active,PUP,No,2,7,0,1034,Yes,2,3,4,5
+6,1258161481724207104,CousinJoeseph,,4137,James Conner,James,Conner,RB,ARI,6.0,Inactive,IR,No,2,7,0,1034,Yes,9,12,15,18
+6,1258161481724207104,CousinJoeseph,,5850,Josh Jacobs,Josh,Jacobs,RB,GB,8.0,Active,,Yes,2,7,0,1034,Yes,25,33,41,49
+6,1258161481724207104,CousinJoeseph,,5859,A.J. Brown,A.J.,Brown,WR,PHI,11.0,Active,Out,Yes,2,7,0,1034,Yes,24,29,37,45
+6,1258161481724207104,CousinJoeseph,,6797,Justin Herbert,Justin,Herbert,QB,LAC,10.0,Active,,Yes,2,7,0,1034,Yes,2,3,4,5
+6,1258161481724207104,CousinJoeseph,,7553,Kyle Pitts,Kyle,Pitts,TE,ATL,8.0,Active,,Yes,2,7,0,1034,No,5,6,9,12
+6,1258161481724207104,CousinJoeseph,,7567,Kenneth Gainwell,Kenneth,Gainwell,RB,PIT,14.0,Active,,No,2,7,0,1034,No,0,1,2,3
+6,1258161481724207104,CousinJoeseph,,9754,Quentin Johnston,Quentin,Johnston,WR,LAC,1.0,Active,,No,2,7,0,1034,No,0,1,2,3
+6,1258161481724207104,CousinJoeseph,,9997,Zay Flowers,Zay,Flowers,WR,BAL,4.0,Active,,Yes,2,7,0,1034,Yes,20,25,33,41
+6,1258161481724207104,CousinJoeseph,,BAL,,Baltimore,Ravens,DEF,BAL,,,,Yes,2,7,0,1034,Yes,1,2,3,4
+7,1262276594265767936,mdoyle042,😺,10222,Jayden Reed,Jayden,Reed,WR,GB,11.0,Inactive,IR,No,4,5,0,1066,Yes,6,9,12,15
+7,1262276594265767936,mdoyle042,😺,10859,Sam LaPorta,Sam,LaPorta,TE,DET,87.0,Active,,Yes,4,5,0,1066,Yes,23,28,36,44
+7,1262276594265767936,mdoyle042,😺,11560,Caleb Williams,Caleb,Williams,QB,CHI,18.0,Active,,No,4,5,0,1066,Yes,1,2,3,4
+7,1262276594265767936,mdoyle042,😺,11628,Marvin Harrison,Marvin,Harrison,WR,ARI,18.0,Active,,Yes,4,5,0,1066,Yes,23,28,36,44
+7,1262276594265767936,mdoyle042,😺,11655,Tyrone Tracy,Tyrone,Tracy,RB,NYG,29.0,Active,,No,4,5,0,1066,No,2,3,4,5
+7,1262276594265767936,mdoyle042,😺,12474,Woody Marks,Woody,Marks,RB,HOU,27.0,Active,,No,4,5,0,1066,No,0,1,2,3
+7,1262276594265767936,mdoyle042,😺,12484,Jayden Higgins,Jayden,Higgins,WR,HOU,81.0,Active,,No,4,5,0,1066,Yes,4,5,6,9
+7,1262276594265767936,mdoyle042,😺,12490,Bhayshul Tuten,Bhayshul,Tuten,RB,JAX,33.0,Active,,No,4,5,0,1066,Yes,5,6,9,12
+7,1262276594265767936,mdoyle042,😺,12493,Oronde Gadsden,Oronde,Gadsden,TE,LAC,86.0,Active,,No,4,5,0,1066,No,0,1,2,3
+7,1262276594265767936,mdoyle042,😺,1945,Chris Boswell,Chris,Boswell,K,PIT,9.0,Active,,Yes,4,5,0,1066,No,0,1,2,3
+7,1262276594265767936,mdoyle042,😺,3321,Tyreek Hill,Tyreek,Hill,WR,MIA,10.0,Inactive,IR,No,4,5,0,1066,Yes,20,25,33,41
+7,1262276594265767936,mdoyle042,😺,4892,Baker Mayfield,Baker,Mayfield,QB,TB,6.0,Active,,Yes,4,5,0,1066,Yes,7,10,13,16
+7,1262276594265767936,mdoyle042,😺,5045,Courtland Sutton,Courtland,Sutton,WR,DEN,14.0,Active,,No,4,5,0,1066,Yes,10,13,16,21
+7,1262276594265767936,mdoyle042,😺,5892,David Montgomery,David,Montgomery,RB,DET,5.0,Active,,Yes,4,5,0,1066,Yes,9,12,15,18
+7,1262276594265767936,mdoyle042,😺,6813,Jonathan Taylor,Jonathan,Taylor,RB,IND,28.0,Active,,Yes,4,5,0,1066,Yes,25,33,41,49
+7,1262276594265767936,mdoyle042,😺,7526,Jaylen Waddle,Jaylen,Waddle,WR,MIA,17.0,Active,,Yes,4,5,0,1066,Yes,5,6,9,12
+7,1262276594265767936,mdoyle042,😺,7569,Nico Collins,Nico,Collins,WR,HOU,12.0,Active,,Yes,4,5,0,1066,Yes,42,50,60,70
+7,1262276594265767936,mdoyle042,😺,7611,Rhamondre Stevenson,Rhamondre,Stevenson,RB,NE,38.0,Active,Out,No,4,5,0,1066,No,0,1,2,3
+7,1262276594265767936,mdoyle042,😺,8150,Kyren Williams,Kyren,Williams,RB,LAR,23.0,Active,,Yes,4,5,0,1066,Yes,27,35,43,51
+7,1262276594265767936,mdoyle042,😺,9504,Kayshon Boutte,Kayshon,Boutte,WR,NE,9.0,Active,Out,No,4,5,0,1066,No,0,1,2,3
+7,1262276594265767936,mdoyle042,😺,LAR,,Los Angeles,Rams,DEF,LAR,,,,Yes,4,5,0,1066,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,11584,Bucky Irving,Bucky,Irving,RB,TB,7.0,Active,Out,No,9,0,0,1242,Yes,27,35,43,51
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,11620,Rome Odunze,Rome,Odunze,WR,CHI,15.0,Active,,Yes,9,0,0,1242,Yes,8,11,14,17
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,11635,Ladd McConkey,Ladd,McConkey,WR,LAC,15.0,Active,,Yes,9,0,0,1242,Yes,22,27,35,43
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,12483,Jack Bech,Jack,Bech,WR,LV,18.0,Active,,No,9,0,0,1242,Yes,1,2,3,4
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3294,Dak Prescott,Dak,Prescott,QB,DAL,4.0,Active,,No,9,0,0,1242,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,4217,George Kittle,George,Kittle,TE,SF,85.0,Active,,Yes,9,0,0,1242,Yes,23,28,36,44
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,5189,Eddy Pineiro,Eddy,Pineiro,K,SF,18.0,Active,,Yes,9,0,0,1242,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,6819,Michael Pittman,Michael,Pittman,WR,IND,11.0,Active,,No,9,0,0,1242,Yes,3,4,5,6
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,6904,Jalen Hurts,Jalen,Hurts,QB,PHI,1.0,Active,,Yes,9,0,0,1242,Yes,22,27,35,43
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,7564,Ja'Marr Chase,Ja'Marr,Chase,WR,CIN,1.0,Active,,No,9,0,0,1242,Yes,50,60,70,80
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,7588,Javonte Williams,Javonte,Williams,RB,DAL,33.0,Active,,No,9,0,0,1242,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,8110,Jake Ferguson,Jake,Ferguson,TE,DAL,87.0,Active,,No,9,0,0,1242,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,8136,Rachaad White,Rachaad,White,RB,TB,1.0,Active,,No,9,0,0,1242,No,0,1,2,3
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,8138,James Cook,James,Cook,RB,BUF,4.0,Active,,Yes,9,0,0,1242,Yes,17,22,27,35
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,8146,Garrett Wilson,Garrett,Wilson,WR,NYJ,5.0,Active,Out,Yes,9,0,0,1242,Yes,17,22,27,35
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,9226,De'Von Achane,De'Von,Achane,RB,MIA,28.0,Active,,Yes,9,0,0,1242,Yes,25,33,41,49
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,9493,Puka Nacua,Puka,Nacua,WR,LAR,12.0,Active,Questionable,Yes,9,0,0,1242,Yes,29,37,45,55
+8,1022224715835969536,packster13,Patrick’s Pigskin Patrol,DEN,,Denver,Broncos,DEF,DEN,,,,Yes,9,0,0,1242,No,1,2,3,4

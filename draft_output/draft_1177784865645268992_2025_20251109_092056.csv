@@ -1,0 +1,161 @@
+pick_no,round,draft_slot,player_id,full_name,first_name,last_name,position,team,picked_by,username,team_name,amount,draft_type
+1,1,2,9997,Zay Flowers,Zay,Flowers,WR,BAL,1258161481724207104,CousinJoeseph,,20,auction
+2,1,2,7564,Ja'Marr Chase,Ja'Marr,Chase,WR,CIN,1258161481724207104,CousinJoeseph,,50,auction
+3,1,5,9221,Jahmyr Gibbs,Jahmyr,Gibbs,RB,DET,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,46,auction
+4,1,4,6786,CeeDee Lamb,CeeDee,Lamb,WR,DAL,1002062621018947584,c4rt3r,Lets Get Tropical ,39,auction
+5,1,5,11632,Malik Nabers,Malik,Nabers,WR,NYG,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,42,auction
+6,1,1,7569,Nico Collins,Nico,Collins,WR,HOU,1262276594265767936,mdoyle042,😺,42,auction
+7,1,8,11566,Jayden Daniels,Jayden,Daniels,QB,WAS,868948404477284352,skolporter,DirtyOldPissJugs,26,auction
+8,1,8,4866,Saquon Barkley,Saquon,Barkley,RB,PHI,868948404477284352,skolporter,DirtyOldPissJugs,44,auction
+9,2,1,11620,Rome Odunze,Rome,Odunze,WR,CHI,1262276594265767936,mdoyle042,😺,8,auction
+10,2,2,BAL,,Baltimore,Ravens,DEF,BAL,1258161481724207104,CousinJoeseph,,1,auction
+11,2,2,12527,Ashton Jeanty,Ashton,Jeanty,RB,LV,1258161481724207104,CousinJoeseph,,37,auction
+12,2,4,9509,Bijan Robinson,Bijan,Robinson,RB,ATL,1002062621018947584,c4rt3r,Lets Get Tropical ,43,auction
+13,2,1,11628,Marvin Harrison,Marvin,Harrison,WR,ARI,1262276594265767936,mdoyle042,😺,23,auction
+14,2,5,3198,Derrick Henry,Derrick,Henry,RB,BAL,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,35,auction
+15,2,7,8112,Drake London,Drake,London,WR,ATL,1257092907945443328,superdoughy,,30,auction
+16,2,7,7547,Amon-Ra St. Brown,Amon-Ra,St. Brown,WR,DET,1257092907945443328,superdoughy,,45,auction
+17,3,4,4984,Josh Allen,Josh,Allen,QB,BUF,1002062621018947584,c4rt3r,Lets Get Tropical ,23,auction
+18,3,2,11533,Brandon Aubrey,Brandon,Aubrey,K,DAL,1258161481724207104,CousinJoeseph,,1,auction
+19,3,5,4881,Lamar Jackson,Lamar,Jackson,QB,BAL,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,23,auction
+20,3,8,6794,Justin Jefferson,Justin,Jefferson,WR,MIN,868948404477284352,skolporter,DirtyOldPissJugs,46,auction
+21,3,8,12514,Emeka Egbuka,Emeka,Egbuka,WR,TB,868948404477284352,skolporter,DirtyOldPissJugs,8,auction
+22,3,2,5850,Josh Jacobs,Josh,Jacobs,RB,GB,1258161481724207104,CousinJoeseph,,25,auction
+23,3,7,8130,Trey McBride,Trey,McBride,TE,ARI,1257092907945443328,superdoughy,,25,auction
+24,3,8,12507,Omarion Hampton,Omarion,Hampton,RB,LAC,868948404477284352,skolporter,DirtyOldPissJugs,25,auction
+25,4,1,8259,Cameron Dicker,Cameron,Dicker,K,LAC,1262276594265767936,mdoyle042,😺,1,auction
+26,4,2,11626,Xavier Legette,Xavier,Legette,WR,CAR,1258161481724207104,CousinJoeseph,,1,auction
+27,4,7,4034,Christian McCaffrey,Christian,McCaffrey,RB,SF,1257092907945443328,superdoughy,,31,auction
+28,4,3,11604,Brock Bowers,Brock,Bowers,TE,LV,1177784354780348416,EMcKown173,Waukee Whalers,27,auction
+29,4,5,11786,Cam Little,Cam,Little,K,JAX,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,1,auction
+30,4,6,11539,Jake Bates,Jake,Bates,K,DET,1022224715835969536,packster13,Patrick’s Pigskin Patrol,1,auction
+31,4,7,4666,Younghoe Koo,Younghoe,Koo,K,NYG,1257092907945443328,superdoughy,,1,auction
+32,4,1,10859,Sam LaPorta,Sam,LaPorta,TE,DET,1262276594265767936,mdoyle042,😺,23,auction
+33,5,1,6813,Jonathan Taylor,Jonathan,Taylor,RB,IND,1262276594265767936,mdoyle042,😺,25,auction
+34,5,8,7553,Kyle Pitts,Kyle,Pitts,TE,ATL,868948404477284352,skolporter,DirtyOldPissJugs,5,auction
+35,5,7,8151,Kenneth Walker,Kenneth,Walker,RB,SEA,1257092907945443328,superdoughy,,21,auction
+36,5,4,12711,Tyler Loop,Tyler,Loop,K,BAL,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+37,5,5,DET,,Detroit,Lions,DEF,DET,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,1,auction
+38,5,6,HOU,,Houston,Texans,DEF,HOU,1022224715835969536,packster13,Patrick’s Pigskin Patrol,1,auction
+39,5,7,PHI,,Philadelphia,Eagles,DEF,PHI,1257092907945443328,superdoughy,,1,auction
+40,5,6,6904,Jalen Hurts,Jalen,Hurts,QB,PHI,1022224715835969536,packster13,Patrick’s Pigskin Patrol,22,auction
+41,6,7,6770,Joe Burrow,Joe,Burrow,QB,CIN,1257092907945443328,superdoughy,,16,auction
+42,6,3,9493,Puka Nacua,Puka,Nacua,WR,LAR,1177784354780348416,EMcKown173,Waukee Whalers,29,auction
+43,6,6,11584,Bucky Irving,Bucky,Irving,RB,TB,1022224715835969536,packster13,Patrick’s Pigskin Patrol,27,auction
+44,6,3,11631,Brian Thomas,Brian,Thomas,WR,JAX,1177784354780348416,EMcKown173,Waukee Whalers,28,auction
+45,6,7,12530,Travis Hunter,Travis,Hunter,WR,JAX,1257092907945443328,superdoughy,,9,auction
+46,6,4,9488,Jaxon Smith-Njigba,Jaxon,Smith-Njigba,WR,SEA,1002062621018947584,c4rt3r,Lets Get Tropical ,18,auction
+47,6,3,8150,Kyren Williams,Kyren,Williams,RB,LAR,1177784354780348416,EMcKown173,Waukee Whalers,27,auction
+48,6,6,4217,George Kittle,George,Kittle,TE,SF,1022224715835969536,packster13,Patrick’s Pigskin Patrol,23,auction
+49,7,3,12529,TreVeyon Henderson,TreVeyon,Henderson,RB,NE,1177784354780348416,EMcKown173,Waukee Whalers,19,auction
+50,7,2,5859,A.J. Brown,A.J.,Brown,WR,PHI,1258161481724207104,CousinJoeseph,,24,auction
+51,7,4,8155,Breece Hall,Breece,Hall,RB,NYJ,1002062621018947584,c4rt3r,Lets Get Tropical ,25,auction
+52,7,6,11635,Ladd McConkey,Ladd,McConkey,WR,LAC,1022224715835969536,packster13,Patrick’s Pigskin Patrol,22,auction
+53,7,1,3321,Tyreek Hill,Tyreek,Hill,WR,MIA,1262276594265767936,mdoyle042,😺,20,auction
+54,7,1,4892,Baker Mayfield,Baker,Mayfield,QB,TB,1262276594265767936,mdoyle042,😺,7,auction
+55,7,6,9226,De'Von Achane,De'Von,Achane,RB,MIA,1022224715835969536,packster13,Patrick’s Pigskin Patrol,25,auction
+56,7,7,5846,DK Metcalf,DK,Metcalf,WR,PIT,1257092907945443328,superdoughy,,11,auction
+57,8,1,5892,David Montgomery,David,Montgomery,RB,DET,1262276594265767936,mdoyle042,😺,9,auction
+58,8,3,9224,Chase Brown,Chase,Brown,RB,CIN,1177784354780348416,EMcKown173,Waukee Whalers,25,auction
+59,8,6,8138,James Cook,James,Cook,RB,BUF,1022224715835969536,packster13,Patrick’s Pigskin Patrol,17,auction
+60,8,3,4046,Patrick Mahomes,Patrick,Mahomes,QB,KC,1177784354780348416,EMcKown173,Waukee Whalers,7,auction
+61,8,8,7594,Chuba Hubbard,Chuba,Hubbard,RB,CAR,868948404477284352,skolporter,DirtyOldPissJugs,11,auction
+62,8,6,12512,Quinshon Judkins,Quinshon,Judkins,RB,CLE,1022224715835969536,packster13,Patrick’s Pigskin Patrol,9,auction
+63,8,3,4983,DJ Moore,DJ,Moore,WR,CHI,1177784354780348416,EMcKown173,Waukee Whalers,10,auction
+64,8,8,10229,Rashee Rice,Rashee,Rice,WR,KC,868948404477284352,skolporter,DirtyOldPissJugs,7,auction
+65,9,3,12526,Tetairoa McMillan,Tetairoa,McMillan,WR,CAR,1177784354780348416,EMcKown173,Waukee Whalers,13,auction
+66,9,5,5849,Kyler Murray,Kyler,Murray,QB,ARI,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,5,auction
+67,9,2,11563,Bo Nix,Bo,Nix,QB,DEN,1258161481724207104,CousinJoeseph,,6,auction
+68,9,4,5927,Terry McLaurin,Terry,McLaurin,WR,WAS,1002062621018947584,c4rt3r,Lets Get Tropical ,14,auction
+69,9,5,4035,Alvin Kamara,Alvin,Kamara,RB,NO,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,15,auction
+70,9,4,8148,Jameson Williams,Jameson,Williams,WR,DET,1002062621018947584,c4rt3r,Lets Get Tropical ,11,auction
+71,9,1,5045,Courtland Sutton,Courtland,Sutton,WR,DEN,1262276594265767936,mdoyle042,😺,10,auction
+72,9,8,2216,Mike Evans,Mike,Evans,WR,TB,868948404477284352,skolporter,DirtyOldPissJugs,8,auction
+73,10,2,12489,RJ Harvey,RJ,Harvey,RB,DEN,1258161481724207104,CousinJoeseph,,6,auction
+74,10,8,5844,T.J. Hockenson,T.J.,Hockenson,TE,MIN,868948404477284352,skolporter,DirtyOldPissJugs,9,auction
+75,10,3,12522,Cam Ward,Cam,Ward,QB,TEN,1177784354780348416,EMcKown173,Waukee Whalers,3,auction
+76,10,6,8146,Garrett Wilson,Garrett,Wilson,WR,NYJ,1022224715835969536,packster13,Patrick’s Pigskin Patrol,17,auction
+77,10,5,4066,Evan Engram,Evan,Engram,TE,DEN,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3,auction
+78,10,6,12517,Colston Loveland,Colston,Loveland,TE,CHI,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3,auction
+79,10,6,6801,Tee Higgins,Tee,Higgins,WR,CIN,1022224715835969536,packster13,Patrick’s Pigskin Patrol,13,auction
+80,10,8,12501,Matthew Golden,Matthew,Golden,WR,GB,868948404477284352,skolporter,DirtyOldPissJugs,4,auction
+81,11,8,12481,Cam Skattebo,Cam,Skattebo,RB,NYG,868948404477284352,skolporter,DirtyOldPissJugs,7,auction
+82,11,8,9758,C.J. Stroud,C.J.,Stroud,QB,HOU,868948404477284352,skolporter,DirtyOldPissJugs,4,auction
+83,11,4,7525,DeVonta Smith,DeVonta,Smith,WR,PHI,1002062621018947584,c4rt3r,Lets Get Tropical ,10,auction
+84,11,5,8228,Jaylen Warren,Jaylen,Warren,RB,PIT,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,2,auction
+85,11,5,8137,George Pickens,George,Pickens,WR,DAL,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,5,auction
+86,11,5,8144,Chris Olave,Chris,Olave,WR,NO,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,6,auction
+87,11,7,7571,Rashod Bateman,Rashod,Bateman,WR,BAL,1257092907945443328,superdoughy,,3,auction
+88,11,8,11638,Ricky Pearsall,Ricky,Pearsall,WR,SF,868948404477284352,skolporter,DirtyOldPissJugs,5,auction
+89,12,1,8205,Isiah Pacheco,Isiah,Pacheco,RB,KC,1262276594265767936,mdoyle042,😺,6,auction
+90,12,2,11624,Xavier Worthy,Xavier,Worthy,WR,KC,1258161481724207104,CousinJoeseph,,9,auction
+91,12,3,11564,Drake Maye,Drake,Maye,QB,NE,1177784354780348416,EMcKown173,Waukee Whalers,3,auction
+92,12,2,4137,James Conner,James,Conner,RB,ARI,1258161481724207104,CousinJoeseph,,9,auction
+93,12,1,7526,Jaylen Waddle,Jaylen,Waddle,WR,MIA,1262276594265767936,mdoyle042,😺,5,auction
+94,12,6,12504,Kaleb Johnson,Kaleb,Johnson,RB,PIT,1022224715835969536,packster13,Patrick’s Pigskin Patrol,7,auction
+95,12,1,1689,Adam Thielen,Adam,Thielen,WR,MIN,1262276594265767936,mdoyle042,😺,3,auction
+96,12,4,5012,Mark Andrews,Mark,Andrews,TE,BAL,1002062621018947584,c4rt3r,Lets Get Tropical ,4,auction
+97,13,1,12490,Bhayshul Tuten,Bhayshul,Tuten,RB,JAX,1262276594265767936,mdoyle042,😺,5,auction
+98,13,2,1466,Travis Kelce,Travis,Kelce,TE,KC,1258161481724207104,CousinJoeseph,,3,auction
+99,13,2,2133,Davante Adams,Davante,Adams,WR,LAR,1258161481724207104,CousinJoeseph,,7,auction
+100,13,1,5967,Tony Pollard,Tony,Pollard,RB,TEN,1262276594265767936,mdoyle042,😺,6,auction
+101,13,5,6790,D'Andre Swift,D'Andre,Swift,RB,CHI,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,5,auction
+102,13,1,10222,Jayden Reed,Jayden,Reed,WR,GB,1262276594265767936,mdoyle042,😺,6,auction
+103,13,5,11637,Keon Coleman,Keon,Coleman,WR,BUF,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,5,auction
+104,13,2,6797,Justin Herbert,Justin,Herbert,QB,LAC,1258161481724207104,CousinJoeseph,,2,auction
+105,14,3,12518,Tyler Warren,Tyler,Warren,TE,IND,1177784354780348416,EMcKown173,Waukee Whalers,5,auction
+106,14,2,12508,Jaxson Dart,Jaxson,Dart,QB,NYG,1258161481724207104,CousinJoeseph,,3,auction
+107,14,5,12519,Luther Burden,Luther,Burden,WR,CHI,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3,auction
+108,14,4,4199,Aaron Jones,Aaron,Jones,RB,MIN,1002062621018947584,c4rt3r,Lets Get Tropical ,5,auction
+109,14,7,4981,Calvin Ridley,Calvin,Ridley,WR,TEN,1257092907945443328,superdoughy,,4,auction
+110,14,2,8154,Brian Robinson,Brian,Robinson,RB,SF,1258161481724207104,CousinJoeseph,,5,auction
+111,14,7,5872,Deebo Samuel,Deebo,Samuel,WR,WAS,1257092907945443328,superdoughy,,7,auction
+112,14,5,11655,Tyrone Tracy,Tyrone,Tracy,RB,NYG,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,2,auction
+113,15,1,11560,Caleb Williams,Caleb,Williams,QB,CHI,1262276594265767936,mdoyle042,😺,1,auction
+114,15,1,11627,Troy Franklin,Troy,Franklin,WR,DEN,1262276594265767936,mdoyle042,😺,2,auction
+115,15,3,12457,Jaydon Blue,Jaydon,Blue,RB,DAL,1177784354780348416,EMcKown173,Waukee Whalers,3,auction
+116,15,4,3163,Jared Goff,Jared,Goff,QB,DET,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+117,15,5,7543,Travis Etienne,Travis,Etienne,RB,JAX,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3,auction
+118,15,4,11565,J.J. McCarthy,J.J.,McCarthy,QB,MIN,1002062621018947584,c4rt3r,Lets Get Tropical ,2,auction
+119,15,7,9753,Zach Charbonnet,Zach,Charbonnet,RB,SEA,1257092907945443328,superdoughy,,3,auction
+120,15,5,9484,Tucker Kraft,Tucker,Kraft,TE,GB,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,2,auction
+121,16,1,DEN,,Denver,Broncos,DEF,DEN,1262276594265767936,mdoyle042,😺,1,auction
+122,16,1,12484,Jayden Higgins,Jayden,Higgins,WR,HOU,1262276594265767936,mdoyle042,😺,4,auction
+123,16,2,4018,Joe Mixon,Joe,Mixon,RB,HOU,1258161481724207104,CousinJoeseph,,2,auction
+124,16,4,PIT,,Pittsburgh,Steelers,DEF,PIT,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+125,16,5,12509,Tre' Harris,Tre',Harris,WR,LAC,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,3,auction
+126,16,6,8183,Brock Purdy,Brock,Purdy,QB,SF,1022224715835969536,packster13,Patrick’s Pigskin Patrol,1,auction
+127,16,5,12510,Jalen Milroe,Jalen,Milroe,QB,SEA,1257132126935982080,ndoyle43,My Nabers Sellin’ Dope,2,auction
+128,16,8,MIN,,Minnesota,Vikings,DEF,MIN,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+129,17,4,12533,Jacory Croskey-Merritt,Jacory,Croskey-Merritt,RB,WAS,1002062621018947584,c4rt3r,Lets Get Tropical ,4,auction
+130,17,3,6783,Jerry Jeudy,Jerry,Jeudy,WR,CLE,1177784354780348416,EMcKown173,Waukee Whalers,4,auction
+131,17,6,9756,Jordan Addison,Jordan,Addison,WR,MIN,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3,auction
+132,17,2,12492,Pat Bryant,Pat,Bryant,WR,DEN,1258161481724207104,CousinJoeseph,,2,auction
+133,17,4,12535,Isaac TeSlaa,Isaac,TeSlaa,WR,DET,1002062621018947584,c4rt3r,Lets Get Tropical ,3,auction
+134,17,8,4195,Jake Elliott,Jake,Elliott,K,PHI,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+135,17,6,12547,Kyle Williams,Kyle,Williams,WR,NE,1022224715835969536,packster13,Patrick’s Pigskin Patrol,2,auction
+136,17,3,8408,Jordan Mason,Jordan,Mason,RB,MIN,1177784354780348416,EMcKown173,Waukee Whalers,1,auction
+137,18,2,12521,Elijah Arroyo,Elijah,Arroyo,TE,SEA,1258161481724207104,CousinJoeseph,,2,auction
+138,18,6,2449,Stefon Diggs,Stefon,Diggs,WR,NE,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3,auction
+139,18,7,12469,Dylan Sampson,Dylan,Sampson,RB,CLE,1257092907945443328,superdoughy,,1,auction
+140,18,8,9225,Tank Bigsby,Tank,Bigsby,RB,PHI,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+141,18,3,11576,Braelon Allen,Braelon,Allen,RB,NYJ,1177784354780348416,EMcKown173,Waukee Whalers,3,auction
+142,18,4,4033,David Njoku,David,Njoku,TE,CLE,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+143,18,6,4039,Cooper Kupp,Cooper,Kupp,WR,SEA,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3,auction
+144,18,7,8134,Khalil Shakir,Khalil,Shakir,WR,BUF,1257092907945443328,superdoughy,,1,auction
+145,19,8,7090,Darnell Mooney,Darnell,Mooney,WR,ATL,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+146,19,7,12497,Tory Horton,Tory,Horton,WR,SEA,1257092907945443328,superdoughy,,2,auction
+147,19,4,12536,Jaylin Noel,Jaylin,Noel,WR,HOU,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+148,19,6,12483,Jack Bech,Jack,Bech,WR,LV,1022224715835969536,packster13,Patrick’s Pigskin Patrol,1,auction
+149,19,6,6819,Michael Pittman,Michael,Pittman,WR,IND,1022224715835969536,packster13,Patrick’s Pigskin Patrol,3,auction
+150,19,8,8126,Wan'Dale Robinson,Wan'Dale,Robinson,WR,NYG,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+151,19,3,5947,Jakobi Meyers,Jakobi,Meyers,WR,LV,1177784354780348416,EMcKown173,Waukee Whalers,1,auction
+152,19,4,12498,Mason Taylor,Mason,Taylor,TE,NYJ,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+153,20,7,9494,Marvin Mims,Marvin,Mims,WR,DEN,1257092907945443328,superdoughy,,1,auction
+154,20,8,12520,Xavier Restrepo,Xavier,Restrepo,WR,TEN,868948404477284352,skolporter,DirtyOldPissJugs,1,auction
+155,20,3,12503,Isaiah Bond,Isaiah,Bond,WR,CLE,1177784354780348416,EMcKown173,Waukee Whalers,1,auction
+156,20,4,6806,J.K. Dobbins,J.K.,Dobbins,RB,DEN,1002062621018947584,c4rt3r,Lets Get Tropical ,1,auction
+157,20,7,4988,Nick Chubb,Nick,Chubb,RB,HOU,1257092907945443328,superdoughy,,1,auction
+158,20,3,7839,Evan McPherson,Evan,McPherson,K,CIN,1177784354780348416,EMcKown173,Waukee Whalers,1,auction
+159,20,7,8143,Jerome Ford,Jerome,Ford,RB,CLE,1257092907945443328,superdoughy,,1,auction
+160,20,3,WAS,,Washington,Commanders,DEF,WAS,1177784354780348416,EMcKown173,Waukee Whalers,1,auction

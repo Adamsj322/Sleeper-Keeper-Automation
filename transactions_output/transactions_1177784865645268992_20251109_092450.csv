@@ -1,0 +1,283 @@
+date,transaction_id,type,team,action,player,waiver_bid
+2025-08-24 22:36:07.489,1265534168205373440,free_agent,Unknown,dropped,Wan'Dale Robinson,0
+2025-08-24 22:36:07.489,1265534168205373440,free_agent,Unknown,added,Tai Felton,0
+2025-08-24 22:37:29.331,1265534511475609600,free_agent,Unknown,dropped,Troy Franklin,0
+2025-08-24 22:50:58.280,1265537904453636096,free_agent,Unknown,added,Jaylin Lane,0
+2025-08-24 22:50:58.280,1265537904453636096,free_agent,Unknown,dropped,David Njoku,0
+2025-08-25 09:11:30.008,1265694065639309312,free_agent,Unknown,dropped,Kyle Pitts,0
+2025-08-25 09:11:30.008,1265694065639309312,free_agent,Unknown,added,Brenton Strange,0
+2025-08-26 09:16:16.517,1266057655210749952,waiver,Unknown,dropped,Brian Robinson,0
+2025-08-26 09:16:16.517,1266057655210749952,waiver,Unknown,added,Kyle Pitts,0
+2025-08-27 07:59:20.445,1266400681867100160,free_agent,Unknown,dropped,Washington Commanders,0
+2025-08-27 07:59:20.445,1266400681867100160,free_agent,Unknown,added,Arizona Cardinals,0
+2025-08-31 16:37:59.147,1267980754625769472,free_agent,Unknown,dropped,Jaydon Blue,0
+2025-08-31 16:37:59.147,1267980754625769472,free_agent,Unknown,added,Ollie Gordon,0
+2025-09-05 17:55:48.864,1269812280166465536,free_agent,Unknown,dropped,Braelon Allen,0
+2025-09-05 17:55:48.864,1269812280166465536,free_agent,Unknown,added,Brian Robinson,0
+2025-09-08 15:51:00.037,1270868033346207744,trade,Unknown,sent,Ja'Marr Chase,0
+2025-09-08 15:51:00.037,1270868033346207744,trade,Unknown,sent,Quinshon Judkins,0
+2025-09-08 15:51:00.037,1270868033346207744,trade,Unknown,received,Quinshon Judkins,0
+2025-09-08 15:51:00.037,1270868033346207744,trade,Unknown,received,Ja'Marr Chase,0
+2025-09-09 07:01:11.468,1271097090289704960,waiver,Unknown,dropped,Brian Robinson,0
+2025-09-09 07:01:11.468,1271097090289704960,waiver,Unknown,added,Javonte Williams,0
+2025-09-09 08:30:03.879,1271119456042496000,waiver,Unknown,dropped,Kyle Pitts,0
+2025-09-09 08:30:03.879,1271119456042496000,waiver,Unknown,added,Javonte Williams,0
+2025-09-09 09:15:15.498,1271130829396934656,waiver,Unknown,added,Will Reichard,0
+2025-09-09 09:15:15.498,1271130829396934656,waiver,Unknown,dropped,Jake Elliott,0
+2025-09-09 20:38:00.311,1271302648271740928,waiver,Unknown,dropped,Kyle Williams,0
+2025-09-09 20:38:00.311,1271302648271740928,waiver,Unknown,added,Harold Fannin,0
+2025-09-09 20:38:44.688,1271302834402369536,waiver,Unknown,dropped,Kaleb Johnson,0
+2025-09-09 20:38:44.688,1271302834402369536,waiver,Unknown,added,Javonte Williams,0
+2025-09-09 20:40:11.844,1271303199965323264,waiver,Unknown,dropped,Brock Purdy,0
+2025-09-09 20:40:11.844,1271303199965323264,waiver,Unknown,added,Justin Fields,0
+2025-09-09 21:03:21.077,1271309026826670080,waiver,Unknown,dropped,Kyle Williams,0
+2025-09-09 21:03:21.077,1271309026826670080,waiver,Unknown,added,David Njoku,0
+2025-09-09 21:50:13.387,1271320822509744128,waiver,Unknown,added,Calvin Austin,0
+2025-09-09 21:50:13.387,1271320822509744128,waiver,Unknown,dropped,Adam Thielen,0
+2025-09-10 05:25:57.378,1271435511524786176,free_agent,Unknown,dropped,Xavier Legette,0
+2025-09-10 05:25:57.378,1271435511524786176,free_agent,Unknown,added,Quentin Johnston,0
+2025-09-10 07:13:59.334,1271462698818744320,free_agent,Unknown,dropped,Arizona Cardinals,0
+2025-09-10 07:13:59.334,1271462698818744320,free_agent,Unknown,added,Los Angeles Rams,0
+2025-09-10 11:09:02.706,1271521852648357888,free_agent,Unknown,dropped,Cooper Kupp,0
+2025-09-10 11:09:02.706,1271521852648357888,free_agent,Unknown,added,Harold Fannin,0
+2025-09-14 14:58:16.858,1273029093201293313,free_agent,Unknown,dropped,Younghoe Koo,0
+2025-09-14 14:58:16.858,1273029093201293313,free_agent,Unknown,added,Jake Elliott,0
+2025-09-14 18:56:22.091,1273089009815396352,trade,Unknown,sent,Terry McLaurin,0
+2025-09-14 18:56:22.091,1273089009815396352,trade,Unknown,sent,Brock Bowers,0
+2025-09-14 18:56:22.091,1273089009815396352,trade,Unknown,received,Terry McLaurin,0
+2025-09-14 18:56:22.091,1273089009815396352,trade,Unknown,received,Brock Bowers,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Jordan Addison,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Puka Nacua,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Kyren Williams,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Jerry Jeudy,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Tee Higgins,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,sent,Colston Loveland,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Jordan Addison,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Puka Nacua,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Kyren Williams,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Tee Higgins,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Jerry Jeudy,0
+2025-09-14 21:15:39.342,1273124062662529024,trade,Unknown,received,Colston Loveland,0
+2025-09-16 17:27:26.287,1273791405562535936,waiver,Unknown,added,Keenan Allen,0
+2025-09-16 17:39:25.078,1273794420386332672,waiver,Unknown,added,Wan'Dale Robinson,0
+2025-09-16 19:26:56.590,1273821479993118720,free_agent,Unknown,dropped,David Njoku,0
+2025-09-16 19:27:32.775,1273821631759798272,waiver,Unknown,dropped,Stefon Diggs,0
+2025-09-16 19:27:32.775,1273821631759798272,waiver,Unknown,added,Cooper Kupp,0
+2025-09-16 19:28:44.091,1273821930884993024,waiver,Unknown,dropped,Houston Texans,0
+2025-09-16 19:28:44.091,1273821930884993024,waiver,Unknown,added,Green Bay Packers,0
+2025-09-17 04:19:22.124,1273955469274157056,free_agent,Unknown,dropped,Los Angeles Rams,0
+2025-09-17 04:19:22.124,1273955469274157056,free_agent,Unknown,added,Seattle Seahawks,0
+2025-09-17 08:11:23.327,1274013859031568384,free_agent,Unknown,dropped,Evan Engram,0
+2025-09-17 08:11:23.327,1274013859031568384,free_agent,Unknown,added,Troy Franklin,0
+2025-09-17 08:33:55.075,1274019528673615872,free_agent,Unknown,dropped,Brian Robinson,0
+2025-09-17 08:33:55.075,1274019528673615872,free_agent,Unknown,added,Tyler Allgeier,0
+2025-09-17 10:21:45.199,1274046666340573184,free_agent,Unknown,added,Daniel Jones,0
+2025-09-17 10:21:45.199,1274046666340573184,free_agent,Unknown,dropped,Jerome Ford,0
+2025-09-17 13:34:28.879,1274095167929847808,free_agent,Unknown,dropped,Seattle Seahawks,0
+2025-09-17 13:34:28.879,1274095167929847808,free_agent,Unknown,added,Tampa Bay Buccaneers,0
+2025-09-17 13:35:35.522,1274095447450865664,free_agent,Unknown,dropped,Evan McPherson,0
+2025-09-17 13:35:35.522,1274095447450865664,free_agent,Unknown,added,Matt Prater,0
+2025-09-17 13:57:51.704,1274101051804381184,free_agent,Unknown,dropped,Brenton Strange,0
+2025-09-17 13:57:51.704,1274101051804381184,free_agent,Unknown,added,Zach Ertz,0
+2025-09-17 13:59:03.359,1274101352347234304,free_agent,Unknown,dropped,Tank Bigsby,0
+2025-09-17 13:59:03.359,1274101352347234304,free_agent,Unknown,added,Jauan Jennings,0
+2025-09-17 13:59:36.896,1274101493011587072,free_agent,Unknown,dropped,C.J. Stroud,0
+2025-09-17 13:59:36.896,1274101493011587072,free_agent,Unknown,added,Jordan Love,0
+2025-09-17 18:22:42.397,1274167702201593856,free_agent,Unknown,added,Dak Prescott,0
+2025-09-17 18:32:47.754,1274170241252880384,free_agent,Unknown,added,Juwan Johnson,0
+2025-09-21 09:11:29.159,1275478534449528832,free_agent,Unknown,added,Rhamondre Stevenson,0
+2025-09-21 09:11:29.159,1275478534449528832,free_agent,Unknown,dropped,Darnell Mooney,0
+2025-09-21 12:53:44.893,1275534468572008448,free_agent,Unknown,added,Russell Wilson,0
+2025-09-22 19:53:06.306,1276002391052787712,waiver,Unknown,dropped,Harold Fannin,0
+2025-09-22 19:53:06.306,1276002391052787712,waiver,Unknown,added,Jake Ferguson,0
+2025-09-22 19:53:56.681,1276002602336665600,waiver,Unknown,dropped,Jerry Jeudy,0
+2025-09-22 19:53:56.681,1276002602336665600,waiver,Unknown,added,Chris Godwin,0
+2025-09-22 20:16:58.111,1276008396474040320,waiver,Unknown,dropped,Marvin Mims,0
+2025-09-22 20:16:58.111,1276008396474040320,waiver,Unknown,added,Trey Benson,0
+2025-09-22 20:24:26.124,1276010275576745984,waiver,Unknown,added,Tyquan Thornton,0
+2025-09-22 20:24:26.124,1276010275576745984,waiver,Unknown,dropped,Dak Prescott,0
+2025-09-23 05:52:43.343,1276153289683013632,waiver,Unknown,added,Tyquan Thornton,0
+2025-09-23 05:52:43.343,1276153289683013632,waiver,Unknown,dropped,Russell Wilson,0
+2025-09-23 07:29:47.290,1276177717087191040,free_agent,Unknown,dropped,Justin Fields,0
+2025-09-23 07:38:13.938,1276179842122932224,waiver,Unknown,dropped,Tyler Allgeier,0
+2025-09-23 07:38:13.938,1276179842122932224,waiver,Unknown,added,Trey Benson,0
+2025-09-23 07:38:39.630,1276179949878792192,waiver,Unknown,dropped,Tampa Bay Buccaneers,0
+2025-09-23 07:38:39.630,1276179949878792192,waiver,Unknown,added,Buffalo Bills,0
+2025-09-23 11:21:02.134,1276235912396677120,free_agent,Unknown,dropped,Rhamondre Stevenson,0
+2025-09-24 03:58:43.972,1276486991143243776,free_agent,Unknown,dropped,Jauan Jennings,0
+2025-09-24 05:45:13.923,1276513792540278784,free_agent,Unknown,dropped,Green Bay Packers,0
+2025-09-24 05:45:13.923,1276513792540278784,free_agent,Unknown,added,Los Angeles Chargers,0
+2025-09-25 07:10:19.272,1276897593791639552,free_agent,Unknown,added,New England Patriots,0
+2025-09-25 09:15:37.291,1276929126652997632,free_agent,Unknown,added,Spencer Shrader,0
+2025-09-25 09:15:37.291,1276929126652997632,free_agent,Unknown,dropped,Matt Prater,0
+2025-09-26 12:46:58.614,1277344703842377728,free_agent,Unknown,added,Dalton Kincaid,0
+2025-09-28 15:20:37.386,1278108145901666305,free_agent,Unknown,added,Jauan Jennings,0
+2025-09-28 16:36:29.737,1278127239845654528,waiver,Unknown,added,Woody Marks,0
+2025-09-28 16:36:29.737,1278127239845654528,waiver,Unknown,dropped,Jauan Jennings,0
+2025-09-29 08:09:24.608,1278362015475175424,waiver,Unknown,added,Kenneth Gainwell,0
+2025-09-29 08:09:24.608,1278362015475175424,waiver,Unknown,dropped,New England Patriots,0
+2025-09-30 07:22:14.951,1278712534899126272,waiver,Unknown,added,Arizona Cardinals,0
+2025-09-30 07:22:14.951,1278712534899126272,waiver,Unknown,dropped,Buffalo Bills,0
+2025-09-30 07:30:30.403,1278714612975419392,waiver,Unknown,added,Darren Waller,0
+2025-09-30 21:59:19.065,1278933256426778624,waiver,Unknown,added,Woody Marks,0
+2025-10-01 05:22:35.091,1279044808249212928,free_agent,Unknown,dropped,Cooper Kupp,0
+2025-10-01 05:22:35.091,1279044808249212928,free_agent,Unknown,added,Rachaad White,0
+2025-10-01 05:46:25.903,1279050809509699584,free_agent,Unknown,added,Cleveland Browns,0
+2025-10-01 05:46:25.903,1279050809509699584,free_agent,Unknown,dropped,Los Angeles Chargers,0
+2025-10-01 07:11:41.401,1279072265463398400,free_agent,Unknown,dropped,Jauan Jennings,0
+2025-10-01 08:24:00.817,1279090466293309440,free_agent,Unknown,dropped,Denver Broncos,0
+2025-10-01 08:24:00.817,1279090466293309440,free_agent,Unknown,added,Kansas City Chiefs,0
+2025-10-01 12:54:19.276,1279158491440766976,free_agent,Unknown,dropped,Tyler Allgeier,0
+2025-10-01 12:54:19.276,1279158491440766976,free_agent,Unknown,added,Emari Demercado,0
+2025-10-01 18:08:08.473,1279237466817036288,free_agent,Unknown,dropped,Emari Demercado,0
+2025-10-01 18:08:08.473,1279237466817036288,free_agent,Unknown,added,Michael Carter,0
+2025-10-02 07:06:05.468,1279433244323885056,free_agent,Unknown,dropped,Aaron Jones,0
+2025-10-02 07:06:05.468,1279433244323885056,free_agent,Unknown,added,Indianapolis Colts,0
+2025-10-02 15:05:36.542,1279553918954659840,free_agent,Unknown,dropped,Dalton Kincaid,0
+2025-10-02 15:05:36.542,1279553918954659840,free_agent,Unknown,added,Sean Tucker,0
+2025-10-02 17:19:46.224,1279587681768046592,free_agent,Unknown,added,Justin Fields,0
+2025-10-02 18:14:37.519,1279601486459834369,free_agent,Unknown,dropped,Justin Fields,0
+2025-10-02 18:14:37.519,1279601486459834369,free_agent,Unknown,added,Rico Dowdle,0
+2025-10-02 19:28:21.635,1279620042547265536,free_agent,Unknown,dropped,Tyrone Tracy,0
+2025-10-02 19:28:21.635,1279620042547265536,free_agent,Unknown,added,Taysom Hill,0
+2025-10-03 08:13:00.890,1279812474090053632,free_agent,Unknown,added,Elic Ayomanor,0
+2025-10-03 08:13:00.890,1279812474090053632,free_agent,Unknown,dropped,Tyquan Thornton,0
+2025-10-05 07:51:27.784,1280531826141597696,free_agent,Unknown,added,Isaiah Davis,0
+2025-10-05 09:06:22.403,1280550677940015104,free_agent,Unknown,dropped,Kansas City Chiefs,0
+2025-10-05 09:06:22.403,1280550677940015104,free_agent,Unknown,added,Buffalo Bills,0
+2025-10-07 06:54:58.717,1281242387095506944,waiver,Unknown,dropped,Juwan Johnson,0
+2025-10-07 06:54:58.717,1281242387095506944,waiver,Unknown,added,Dalton Kincaid,0
+2025-10-07 07:04:48.790,1281244862036865024,waiver,Unknown,dropped,Arizona Cardinals,0
+2025-10-07 07:04:48.790,1281244862036865024,waiver,Unknown,added,Green Bay Packers,0
+2025-10-07 07:06:14.193,1281245220247195648,waiver,Unknown,added,Chase McLaughlin,0
+2025-10-07 07:06:14.193,1281245220247195648,waiver,Unknown,dropped,Spencer Shrader,0
+2025-10-07 08:07:39.788,1281260678753050624,waiver,Unknown,dropped,Cleveland Browns,0
+2025-10-07 08:07:39.788,1281260678753050624,waiver,Unknown,added,Green Bay Packers,0
+2025-10-07 09:12:22.705,1281276964883161088,waiver,Unknown,added,Chase McLaughlin,0
+2025-10-07 09:12:22.705,1281276964883161088,waiver,Unknown,dropped,Cameron Dicker,0
+2025-10-07 18:54:06.127,1281423360449859584,waiver,Unknown,added,Kareem Hunt,0
+2025-10-07 18:54:22.463,1281423428967997440,waiver,Unknown,added,Romeo Doubs,0
+2025-10-07 20:06:55.906,1281441688627208192,waiver,Unknown,dropped,Indianapolis Colts,0
+2025-10-07 20:06:55.906,1281441688627208192,waiver,Unknown,added,Matt Gay,0
+2025-10-07 20:57:22.358,1281454382486925312,waiver,Unknown,dropped,Jakobi Meyers,0
+2025-10-07 20:57:22.358,1281454382486925312,waiver,Unknown,added,Stefon Diggs,0
+2025-10-08 07:06:50.360,1281607759803977728,free_agent,Unknown,dropped,Sean Tucker,0
+2025-10-08 07:12:49.887,1281609267773710336,free_agent,Unknown,dropped,Spencer Shrader,0
+2025-10-08 07:13:46.084,1281609503476846592,free_agent,Unknown,dropped,Arizona Cardinals,0
+2025-10-08 07:14:07.721,1281609594233196544,free_agent,Unknown,added,Denver Broncos,0
+2025-10-08 08:27:17.532,1281628006435033088,free_agent,Unknown,dropped,Isaiah Davis,0
+2025-10-08 08:27:17.532,1281628006435033088,free_agent,Unknown,added,New England Patriots,0
+2025-10-08 08:41:10.935,1281631501976367104,free_agent,Unknown,dropped,Stefon Diggs,0
+2025-10-08 08:42:03.217,1281631721267163136,free_agent,Unknown,added,Brandon McManus,0
+2025-10-08 22:59:00.606,1281847381423325184,waiver,Unknown,dropped,Brandon McManus,0
+2025-10-08 22:59:00.606,1281847381423325184,waiver,Unknown,added,Cameron Dicker,0
+2025-10-09 12:28:52.478,1282051190510583808,free_agent,Unknown,dropped,Kareem Hunt,0
+2025-10-09 12:29:37.761,1282051380441264128,free_agent,Unknown,added,Matt Prater,0
+2025-10-09 12:29:37.761,1282051380441264128,free_agent,Unknown,dropped,Will Reichard,0
+2025-10-09 12:47:22.554,1282055846506790912,free_agent,Unknown,added,Jacksonville Jaguars,0
+2025-10-09 23:21:22.349,1282215396966936576,waiver,Unknown,added,Stefon Diggs,0
+2025-10-12 10:11:07.765,1283103689388609536,free_agent,Unknown,added,Matthew Stafford,0
+2025-10-12 10:11:07.765,1283103689388609536,free_agent,Unknown,dropped,Kyler Murray,0
+2025-10-12 10:19:25.096,1283105775345991680,free_agent,Unknown,added,Jakobi Meyers,0
+2025-10-12 18:38:26.133,1283231357153079296,trade,Unknown,received,Kyren Williams,0
+2025-10-12 18:38:26.133,1283231357153079296,trade,Unknown,sent,Kyren Williams,0
+2025-10-12 18:38:26.133,1283231357153079296,trade,Unknown,received,Rome Odunze,0
+2025-10-12 18:38:26.133,1283231357153079296,trade,Unknown,sent,Rome Odunze,0
+2025-10-12 18:48:15.888,1283233830764838912,trade,Unknown,sent,Tory Horton,0
+2025-10-12 18:48:15.888,1283233830764838912,trade,Unknown,received,Rico Dowdle,0
+2025-10-12 18:48:15.888,1283233830764838912,trade,Unknown,received,Tory Horton,0
+2025-10-12 18:48:15.888,1283233830764838912,trade,Unknown,sent,Rico Dowdle,0
+2025-10-14 07:16:04.533,1283784411367636992,waiver,Unknown,dropped,Michael Carter,0
+2025-10-14 07:16:04.533,1283784411367636992,waiver,Unknown,added,Kimani Vidal,0
+2025-10-14 11:28:09.946,1283847851952066560,waiver,Unknown,dropped,Jake Bates,0
+2025-10-14 11:28:09.946,1283847851952066560,waiver,Unknown,added,Eddy Pineiro,0
+2025-10-15 20:28:27.419,1284346208554340352,free_agent,Unknown,dropped,Jacksonville Jaguars,0
+2025-10-15 20:29:39.668,1284346511588593664,free_agent,Unknown,dropped,Matt Prater,0
+2025-10-15 20:29:39.668,1284346511588593664,free_agent,Unknown,added,Jason Myers,0
+2025-10-15 20:30:16.286,1284346665171443712,free_agent,Unknown,dropped,Jason Myers,0
+2025-10-15 20:30:22.750,1284346692287623168,free_agent,Unknown,added,Will Reichard,0
+2025-10-15 21:24:22.922,1284360282554003456,free_agent,Unknown,dropped,Stefon Diggs,0
+2025-10-15 23:04:49.404,1284385559451557888,free_agent,Unknown,dropped,Troy Franklin,0
+2025-10-15 23:04:49.404,1284385559451557888,free_agent,Unknown,added,Kameron Johnson,0
+2025-10-15 23:08:43.755,1284386542390906880,free_agent,Unknown,dropped,Buffalo Bills,0
+2025-10-15 23:08:43.755,1284386542390906880,free_agent,Unknown,added,Seattle Seahawks,0
+2025-10-16 21:01:27.931,1284716903285145600,trade,Unknown,sent,Patrick Mahomes,0
+2025-10-16 21:01:27.931,1284716903285145600,trade,Unknown,received,Patrick Mahomes,0
+2025-10-16 21:01:27.931,1284716903285145600,trade,Unknown,received,Luther Burden,0
+2025-10-16 21:01:27.931,1284716903285145600,trade,Unknown,sent,Luther Burden,0
+2025-10-18 19:08:29.597,1285413248627118080,free_agent,Unknown,dropped,Jakobi Meyers,0
+2025-10-19 08:56:33.244,1285621636946460672,free_agent,Unknown,dropped,Darren Waller,0
+2025-10-19 08:56:33.244,1285621636946460672,free_agent,Unknown,added,Luke McCaffrey,0
+2025-10-19 10:06:41.749,1285639288695820288,free_agent,Unknown,dropped,Green Bay Packers,0
+2025-10-19 10:06:41.749,1285639288695820288,free_agent,Unknown,added,Kansas City Chiefs,0
+2025-10-21 12:06:08.896,1286394125616185344,trade,Unknown,received,Mike Evans,0
+2025-10-21 12:06:08.896,1286394125616185344,trade,Unknown,sent,Tee Higgins,0
+2025-10-21 12:06:08.896,1286394125616185344,trade,Unknown,sent,Mike Evans,0
+2025-10-21 12:06:08.896,1286394125616185344,trade,Unknown,received,Tee Higgins,0
+2025-10-22 05:42:45.038,1286660028308144128,free_agent,Unknown,dropped,Kansas City Chiefs,0
+2025-10-22 05:42:45.038,1286660028308144128,free_agent,Unknown,added,Indianapolis Colts,0
+2025-10-22 07:52:01.051,1286692559384502272,free_agent,Unknown,added,Los Angeles Chargers,0
+2025-10-22 07:52:01.051,1286692559384502272,free_agent,Unknown,dropped,Denver Broncos,0
+2025-10-22 19:05:21.786,1286862012353114112,free_agent,Unknown,dropped,Tony Pollard,0
+2025-10-22 19:05:21.786,1286862012353114112,free_agent,Unknown,added,Rhamondre Stevenson,0
+2025-10-22 19:06:25.615,1286862280067141632,free_agent,Unknown,dropped,Seattle Seahawks,0
+2025-10-22 19:06:25.615,1286862280067141632,free_agent,Unknown,added,Atlanta Falcons,0
+2025-10-23 06:44:05.995,1287037855226433536,free_agent,Unknown,dropped,Matthew Stafford,0
+2025-10-23 06:45:24.575,1287038184819036160,free_agent,Unknown,added,Tampa Bay Buccaneers,0
+2025-10-23 06:45:24.575,1287038184819036160,free_agent,Unknown,dropped,Luke McCaffrey,0
+2025-10-23 06:45:42.099,1287038258319990784,free_agent,Unknown,added,Wil Lutz,0
+2025-10-23 06:45:42.099,1287038258319990784,free_agent,Unknown,dropped,Cam Little,0
+2025-10-23 15:34:54.883,1287171439144759296,free_agent,Unknown,added,Cade Otton,0
+2025-10-23 15:34:54.883,1287171439144759296,free_agent,Unknown,dropped,Trey Benson,0
+2025-10-24 17:59:39.813,1287570254251192320,free_agent,Unknown,added,Chimere Dike,0
+2025-10-24 17:59:39.813,1287570254251192320,free_agent,Unknown,dropped,Woody Marks,0
+2025-10-24 18:08:23.457,1287572450573299712,free_agent,Unknown,added,Kyle Monangai,0
+2025-10-24 18:08:23.457,1287572450573299712,free_agent,Unknown,dropped,Chimere Dike,0
+2025-10-25 11:07:35.306,1287828940018155520,free_agent,Unknown,added,Joe Flacco,0
+2025-10-28 07:07:07.349,1288855588377219072,waiver,Unknown,dropped,Matt Gay,0
+2025-10-28 07:07:07.349,1288855588377219072,waiver,Unknown,added,Green Bay Packers,0
+2025-10-28 08:47:59.965,1288880974884536320,waiver,Unknown,dropped,Kyle Monangai,0
+2025-10-28 08:47:59.965,1288880974884536320,waiver,Unknown,added,Tyrone Tracy,0
+2025-10-28 08:53:30.547,1288882361450139648,waiver,Unknown,dropped,Calvin Austin,0
+2025-10-28 08:53:30.547,1288882361450139648,waiver,Unknown,added,Kayshon Boutte,0
+2025-10-28 08:56:14.979,1288883051127898112,waiver,Unknown,dropped,Dalton Kincaid,0
+2025-10-28 08:56:14.979,1288883051127898112,waiver,Unknown,added,Oronde Gadsden,0
+2025-10-29 07:17:11.406,1289220509841498112,free_agent,Unknown,dropped,Pittsburgh Steelers,0
+2025-10-29 07:19:25.175,1289221070909349888,free_agent,Unknown,dropped,Mason Taylor,0
+2025-10-29 09:01:56.866,1289246872971526144,free_agent,Unknown,dropped,Chase McLaughlin,0
+2025-10-29 09:01:56.866,1289246872971526144,free_agent,Unknown,added,Jake Bates,0
+2025-10-29 09:02:39.057,1289247049929224192,free_agent,Unknown,dropped,Atlanta Falcons,0
+2025-10-29 09:02:39.057,1289247049929224192,free_agent,Unknown,added,Los Angeles Rams,0
+2025-10-29 09:53:48.622,1289259924622184448,free_agent,Unknown,dropped,Elic Ayomanor,0
+2025-10-29 09:55:32.493,1289260360288714752,free_agent,Unknown,dropped,Matthew Golden,0
+2025-10-29 09:55:32.493,1289260360288714752,free_agent,Unknown,added,Kareem Hunt,0
+2025-10-29 09:57:31.271,1289260858479771648,free_agent,Unknown,dropped,Isiah Pacheco,0
+2025-10-29 09:57:48.382,1289260930248486912,free_agent,Unknown,added,Woody Marks,0
+2025-10-29 11:21:31.702,1289281999579680768,free_agent,Unknown,dropped,Indianapolis Colts,0
+2025-10-29 11:21:31.702,1289281999579680768,free_agent,Unknown,added,San Francisco 49ers,0
+2025-10-30 15:45:06.354,1289710718903406592,free_agent,Unknown,dropped,Jake Elliott,0
+2025-10-30 15:45:06.354,1289710718903406592,free_agent,Unknown,added,Brandon McManus,0
+2025-10-30 15:46:04.295,1289710961925566464,free_agent,Unknown,dropped,Philadelphia Eagles,0
+2025-10-30 15:46:04.295,1289710961925566464,free_agent,Unknown,added,Jacksonville Jaguars,0
+2025-11-01 13:19:24.041,1290398826716221440,free_agent,Unknown,added,Sam Darnold,0
+2025-11-02 11:43:53.713,1290752279338557440,free_agent,Unknown,added,Seattle Seahawks,0
+2025-11-02 11:43:53.713,1290752279338557440,free_agent,Unknown,dropped,Minnesota Vikings,0
+2025-11-05 05:47:39.878,1291749794573725696,free_agent,Unknown,dropped,Chris Godwin,0
+2025-11-05 05:48:20.241,1291749963868434432,free_agent,Unknown,dropped,San Francisco 49ers,0
+2025-11-05 05:48:20.241,1291749963868434432,free_agent,Unknown,added,Denver Broncos,0
+2025-11-05 06:57:44.343,1291767429373886464,free_agent,Unknown,dropped,Green Bay Packers,0
+2025-11-05 06:57:44.343,1291767429373886464,free_agent,Unknown,added,Buffalo Bills,0
+2025-11-05 07:49:18.845,1291780408656023552,free_agent,Unknown,dropped,Los Angeles Chargers,0
+2025-11-05 07:49:18.845,1291780408656023552,free_agent,Unknown,added,Cleveland Browns,0
+2025-11-06 19:16:15.970,1292315673678061568,free_agent,Unknown,dropped,New England Patriots,0
+2025-11-06 19:16:15.970,1292315673678061568,free_agent,Unknown,added,Cairo Santos,0
+2025-11-07 07:20:30.947,1292497937057718272,free_agent,Unknown,dropped,Chuba Hubbard,0
+2025-11-07 07:20:30.947,1292497937057718272,free_agent,Unknown,added,Aaron Jones,0
+2025-11-07 07:22:09.316,1292498349647200256,free_agent,Unknown,dropped,Jordan Love,0
+2025-11-07 07:22:09.316,1292498349647200256,free_agent,Unknown,added,Tez Johnson,0
+2025-11-07 15:24:21.472,1292619699909058560,free_agent,Unknown,dropped,Kameron Johnson,0
+2025-11-07 15:24:21.472,1292619699909058560,free_agent,Unknown,added,Parker Washington,0
+2025-11-07 15:24:52.838,1292619831467593728,free_agent,Unknown,dropped,Tucker Kraft,0
+2025-11-07 15:24:52.838,1292619831467593728,free_agent,Unknown,added,Luke Musgrave,0
+2025-11-09 09:18:55.708,1293252512320602112,free_agent,Unknown,added,Chris Boswell,0
+2025-11-09 09:18:55.708,1293252512320602112,free_agent,Unknown,dropped,Jake Bates,0
